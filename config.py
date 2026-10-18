@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 
-OWNER_ID = 6294145053
+OWNER_ID = 5247846699
 
 load_dotenv()
 
